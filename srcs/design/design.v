@@ -1,5 +1,4 @@
 `timescale 1ns / 1ps
-
 module ALU_8_Bit #(parameter Op_bits = 8,CMD_bits  =4) (
     input CLK,
     input RST,
